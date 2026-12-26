@@ -1,0 +1,6 @@
+{
+  "name": "Open World Simulator",
+  "description": "Realistic 3D open-world city simulator by Tyagi Studio featuring two cities, a highway bridge, luxury cars, properties, airports, railways, and the Sooryavansham cinematic mission.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
